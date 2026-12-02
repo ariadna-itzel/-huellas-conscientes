@@ -1,5 +1,5 @@
 :root {
-  /* Paleta amarillito crema, verde oliva y rosita */
+  
   --cream-light: #fbf6e8;
   --cream-warm: #f6edd6;
   --olive-dark: #3f553b;
@@ -14,7 +14,7 @@
   --text-muted: #5a6353;
   --divider: #d8ccb8;
 
-  /* Tipografías */
+
   --font-serif: "Fraunces", Georgia, serif;
   --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
 
@@ -139,9 +139,7 @@ h1, h2, h3, .brand {
   letter-spacing: 0.05em;
 }
 
-/* =========================================================
-   ESTRUCTURA BASE TIPO "DIAPOSITIVA" CON RAYITAS DIVISORIAS
-   ========================================================= */
+
 .slide {
   position: relative;
   padding: 84px 0;
@@ -151,9 +149,7 @@ h1, h2, h3, .brand {
   background-repeat: no-repeat;
 }
 
-/* =========================================================
-   DIAPOSITIVA 1: HERO CON CUADRITOS (GINGHAM) + FOTO PERRITO
-   ========================================================= */
+
 .slide-hero {
   /* Patrón de cuadritos en tonos amarillito crema, rosita pastel y verde oliva suave */
   background-color: #fbf5e6;
@@ -262,9 +258,7 @@ h1, h2, h3, .brand {
   display: block;
 }
 
-/* =========================================================
-   ENCABEZADOS DE SECCIÓN
-   ========================================================= */
+
 .section-header {
   max-width: 660px;
   margin-bottom: 40px;
@@ -309,9 +303,7 @@ h1, h2, h3, .brand {
   color: #e6eadf;
 }
 
-/* =========================================================
-   DIAPOSITIVA 2: QUÉ ES (AMARILLITO CREMA + TARJETAS POLAROID)
-   ========================================================= */
+
 .slide-que-es {
   background-color: var(--cream-light);
   /* Para agregar imagen de fondo aquí:
@@ -371,9 +363,7 @@ h1, h2, h3, .brand {
   font-size: 0.95rem;
 }
 
-/* =========================================================
-   DIAPOSITIVA 3: MITOS VS REALIDADES (VERDE OLIVA OSCURO)
-   ========================================================= */
+
 .slide-mitos {
   background-color: var(--olive-dark);
   /* Para agregar imagen de fondo aquí:
@@ -456,9 +446,7 @@ h1, h2, h3, .brand {
   display: none;
 }
 
-/* =========================================================
-   DIAPOSITIVA 4: TENENCIA RESPONSABLE (AMARILLITO CÁLIDO)
-   ========================================================= */
+
 .slide-tenencia {
   background-color: var(--cream-warm);
   /* Para agregar imagen de fondo aquí:
@@ -493,9 +481,7 @@ h1, h2, h3, .brand {
 }
 
 
-/* =========================================================
-   DIAPOSITIVA 5: CÓMO ACTUAR (ROSITA EMPOLVADO)
-   ========================================================= */
+
 .slide-actuar {
   background-color: var(--pink-blush);
   /* Para agregar imagen de fondo aquí:
@@ -542,9 +528,7 @@ h1, h2, h3, .brand {
   font-size: 0.95rem;
 }
 
-/* =========================================================
-   FOOTER
-   ========================================================= */
+
 .site-footer {
   padding: 28px 0;
   background: var(--cream-light);
@@ -559,9 +543,7 @@ h1, h2, h3, .brand {
   color: var(--text-muted);
 }
 
-/* =========================================================
-   RESPONSIVE MÓVIL
-   ========================================================= */
+/*adaptacion a vista de movil*/
 @media (max-width: 820px) {
   .nav-wrapper {
     display: flex;
