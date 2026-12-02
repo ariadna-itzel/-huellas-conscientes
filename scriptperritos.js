@@ -35,7 +35,7 @@ filterButtons.forEach((button) => {
   });
 });
 
-// Barra de progreso del checklist de tenencia responsable
+
 const careItems = document.querySelectorAll(".care-item");
 const progressLabel = document.getElementById("progressLabel");
 const progressFill = document.getElementById("progressFill");
