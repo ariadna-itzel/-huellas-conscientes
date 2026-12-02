@@ -1,5 +1,5 @@
 :root {
-  
+  /* Paleta amarillito crema, verde oliva y rosita */
   --cream-light: #fbf6e8;
   --cream-warm: #f6edd6;
   --olive-dark: #3f553b;
@@ -14,7 +14,7 @@
   --text-muted: #5a6353;
   --divider: #d8ccb8;
 
-
+  /* Tipografías */
   --font-serif: "Fraunces", Georgia, serif;
   --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
 
@@ -139,7 +139,9 @@ h1, h2, h3, .brand {
   letter-spacing: 0.05em;
 }
 
-
+/* =========================================================
+   ESTRUCTURA BASE TIPO "DIAPOSITIVA" CON RAYITAS DIVISORIAS
+   ========================================================= */
 .slide {
   position: relative;
   padding: 84px 0;
@@ -149,7 +151,9 @@ h1, h2, h3, .brand {
   background-repeat: no-repeat;
 }
 
-
+/* =========================================================
+   DIAPOSITIVA 1: HERO CON CUADRITOS (GINGHAM) + FOTO PERRITO
+   ========================================================= */
 .slide-hero {
   /* Patrón de cuadritos en tonos amarillito crema, rosita pastel y verde oliva suave */
   background-color: #fbf5e6;
@@ -258,7 +262,9 @@ h1, h2, h3, .brand {
   display: block;
 }
 
-
+/* =========================================================
+   ENCABEZADOS DE SECCIÓN
+   ========================================================= */
 .section-header {
   max-width: 660px;
   margin-bottom: 40px;
@@ -303,7 +309,9 @@ h1, h2, h3, .brand {
   color: #e6eadf;
 }
 
-
+/* =========================================================
+   DIAPOSITIVA 2: QUÉ ES (AMARILLITO CREMA + TARJETAS POLAROID)
+   ========================================================= */
 .slide-que-es {
   background-color: var(--cream-light);
   /* Para agregar imagen de fondo aquí:
@@ -363,7 +371,9 @@ h1, h2, h3, .brand {
   font-size: 0.95rem;
 }
 
-
+/* =========================================================
+   DIAPOSITIVA 3: MITOS VS REALIDADES (VERDE OLIVA OSCURO)
+   ========================================================= */
 .slide-mitos {
   background-color: var(--olive-dark);
   /* Para agregar imagen de fondo aquí:
@@ -446,7 +456,9 @@ h1, h2, h3, .brand {
   display: none;
 }
 
-
+/* =========================================================
+   DIAPOSITIVA 4: TENENCIA RESPONSABLE (AMARILLITO CÁLIDO)
+   ========================================================= */
 .slide-tenencia {
   background-color: var(--cream-warm);
   /* Para agregar imagen de fondo aquí:
@@ -481,7 +493,9 @@ h1, h2, h3, .brand {
 }
 
 
-
+/* =========================================================
+   DIAPOSITIVA 5: CÓMO ACTUAR (ROSITA EMPOLVADO)
+   ========================================================= */
 .slide-actuar {
   background-color: var(--pink-blush);
   /* Para agregar imagen de fondo aquí:
@@ -527,8 +541,168 @@ h1, h2, h3, .brand {
   color: var(--text-muted);
   font-size: 0.95rem;
 }
+/* =========================================================
+   DIAPOSITIVA 6: MINIJUEGO DE CUIDADO CANINO
+   ========================================================= */
+.slide-juego {
+  background-color: var(--cream-light);
+}
+
+.pet-game-board {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.pet-stage {
+  background: var(--white-paper);
+  border: 1.5px solid var(--divider);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.pet-status-bar {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.stat-pill {
+  background: var(--cream-warm);
+  border: 1px solid var(--divider);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.85rem;
+  color: var(--text-dark);
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.stat-pill strong {
+  color: var(--olive-dark);
+}
+
+.btn-reset-pet {
+  background: transparent;
+  border: 1.5px solid var(--olive-dark);
+  color: var(--olive-dark);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-reset-pet:hover {
+  background: var(--olive-dark);
+  color: var(--white-paper);
+}
+
+.pet-bubble {
+  background: var(--pink-soft);
+  border: 1.5px solid var(--pink-blush);
+  color: var(--text-dark);
+  border-radius: 14px;
+  padding: 10px 16px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-align: center;
+  max-width: 420px;
+}
+
+.pet-canvas-wrap {
+  width: 100%;
+  background: linear-gradient(180deg, var(--cream-light) 0%, var(--cream-warm) 100%);
+  border: 1.5px dashed var(--divider);
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pet-svg {
+  width: min(270px, 100%);
+  height: auto;
+}
+
+.pet-controls {
+  background: var(--cream-warm);
+  border: 1.5px solid var(--divider);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.control-title {
+  font-size: 1.05rem;
+  color: var(--olive-dark);
+  background: var(--white-paper);
+  border: 1.5px solid var(--divider);
+  border-radius: 10px;
+  padding: 7px 14px;
+}
+
+.option-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pet-option-btn {
+  border: 1.5px solid var(--olive-dark);
+  background: var(--white-paper);
+  color: var(--olive-dark);
+  border-radius: 10px;
+  padding: 8px 13px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.pet-option-btn:hover {
+  transform: translateY(-1px);
+  background: var(--olive-soft);
+}
+
+.pet-option-btn.active {
+  background: var(--olive-dark);
+  color: var(--white-paper);
+}
 
 
+@media (max-width: 820px) {
+  .pet-game-board {
+    grid-template-columns: 1fr;
+  }
+}S
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
 .site-footer {
   padding: 28px 0;
   background: var(--cream-light);
@@ -543,7 +717,9 @@ h1, h2, h3, .brand {
   color: var(--text-muted);
 }
 
-/*adaptacion a vista de movil*/
+/* =========================================================
+   RESPONSIVE MÓVIL
+   ========================================================= */
 @media (max-width: 820px) {
   .nav-wrapper {
     display: flex;
@@ -579,5 +755,218 @@ h1, h2, h3, .brand {
   .tilt-left,
   .tilt-right {
     transform: none;
+  }
+}
+/* =========================================================
+   DIAPOSITIVA 6: MINIJUEGO DE CUIDADO CANINO
+   ========================================================= */
+.slide-juego {
+  background-color: var(--cream-light);
+}
+
+.pet-game-board {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.pet-stage {
+  background: var(--white-paper);
+  border: 1.5px solid var(--divider);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.pet-status-bar {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.stat-pill {
+  background: var(--cream-warm);
+  border: 1px solid var(--divider);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.85rem;
+  color: var(--text-dark);
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.stat-pill strong {
+  color: var(--olive-dark);
+}
+
+.btn-reset-pet {
+  background: transparent;
+  border: 1.5px solid var(--olive-dark);
+  color: var(--olive-dark);
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-reset-pet:hover {
+  background: var(--olive-dark);
+  color: var(--white-paper);
+}
+
+.pet-bubble {
+  background: var(--pink-soft);
+  border: 1.5px solid var(--pink-blush);
+  color: var(--text-dark);
+  border-radius: 14px;
+  padding: 10px 16px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-align: center;
+  max-width: 420px;
+}
+
+.pet-canvas-wrap {
+  width: 100%;
+  background: linear-gradient(180deg, var(--cream-light) 0%, var(--cream-warm) 100%);
+  border: 1.5px dashed var(--divider);
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pet-photo-scene {
+  position: relative;
+  width: min(300px, 100%);
+  aspect-ratio: 1 / 1.05;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid var(--divider);
+  background: var(--white-paper);
+  box-shadow: var(--shadow-card);
+}
+
+.pet-main-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.pet-collar-card,
+.pet-food-card {
+  position: absolute;
+  width: 86px;
+  background: var(--white-paper);
+  border: 1.5px solid var(--olive-dark);
+  border-radius: 10px;
+  padding: 5px;
+  box-shadow: 0 6px 14px rgba(47, 56, 41, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.pet-collar-card {
+  left: 10px;
+  bottom: 10px;
+}
+
+.pet-food-card {
+  right: 10px;
+  bottom: 10px;
+}
+
+.pet-collar-card img,
+.pet-food-card img {
+  width: 100%;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.pet-collar-card span,
+.pet-food-card span {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--olive-dark);
+  text-align: center;
+  line-height: 1.15;
+}
+
+.pet-controls {
+  background: var(--cream-warm);
+  border: 1.5px solid var(--divider);
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.control-title {
+  font-size: 1.05rem;
+  color: var(--olive-dark);
+  background: var(--white-paper);
+  border: 1.5px solid var(--divider);
+  border-radius: 10px;
+  padding: 7px 14px;
+}
+
+.option-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pet-option-btn {
+  border: 1.5px solid var(--olive-dark);
+  background: var(--white-paper);
+  color: var(--olive-dark);
+  border-radius: 10px;
+  padding: 8px 13px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.pet-option-btn:hover {
+  transform: translateY(-1px);
+  background: var(--olive-soft);
+}
+
+.pet-option-btn.active {
+  background: var(--olive-dark);
+  color: var(--white-paper);
+}
+
+@media (max-width: 820px) {
+  .pet-game-board {
+    grid-template-columns: 1fr;
   }
 }

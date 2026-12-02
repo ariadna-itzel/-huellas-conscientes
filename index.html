@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Huellas Conscientes | Información y Prevención del Maltrato Canino</title>
- 
+  <!-- Tipografías estilo editorial (serif para títulos + sans limpia para lectura) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styleperritos.css" />
 </head>
 <body>
- 
+  <!-- Barra superior centrada estilo editorial -->
   <header class="site-header">
     <div class="container nav-wrapper">
       <nav class="nav-group nav-left">
@@ -34,7 +34,7 @@
       </button>
     </div>
 
-    
+    <!-- Menú desplegable en celular -->
     <nav class="mobile-menu" id="mobileMenu">
       <a href="#que-es">¿Qué es?</a>
       <a href="#mitos">Mitos y Realidades</a>
@@ -44,7 +44,7 @@
   </header>
 
   <main id="inicio">
-   
+    <!-- DIAPOSITIVA 1: HERO CON CUADRITOS + PERRITO -->
     <section class="slide slide-hero">
       <div class="container hero-grid">
         <div class="hero-content">
@@ -60,7 +60,7 @@
           </div>
         </div>
 
-        
+        <!-- Espacio listo para tu imagen de perrito (ideal en PNG sin fondo o foto cuadrada) -->
         <div class="hero-visual">
           <div class="hero-photo-frame">
             <!-- Reemplaza el src por tu imagen, por ejemplo: src="img/perrito-hero.png" -->
@@ -73,7 +73,7 @@
       </div>
     </section>
 
-    
+    <!-- DIAPOSITIVA 2: FONDO AMARILLITO CREMA (TARJETAS TIPO POLAROID) -->
     <section id="que-es" class="slide slide-que-es">
       <div class="container">
         <div class="section-header centered">
@@ -122,7 +122,7 @@
       </div>
     </section>
 
-   
+    <!-- DIAPOSITIVA 3: FONDO VERDE OLIVA INTENSO (ESTILO SELLO / FILOSOFÍA) -->
     <section id="mitos" class="slide slide-mitos">
       <div class="container">
         <div class="section-header centered light-text">
@@ -177,7 +177,7 @@
       </div>
     </section>
 
-    
+    <!-- DIAPOSITIVA 4: FONDO AMARILLITO SUAVE (TENENCIA RESPONSABLE) -->
     <section id="tenencia" class="slide slide-tenencia">
       <div class="container">
         <div class="section-header centered">
@@ -215,7 +215,7 @@
       </div>
     </section>
 
-   
+    <!-- DIAPOSITIVA 5: FONDO ROSITA EMPOLVADO (CÓMO ACTUAR) -->
     <section id="como-actuar" class="slide slide-actuar">
       <div class="container">
         <div class="section-header centered">
@@ -272,6 +272,114 @@
       <p class="footer-note">Realizado por Ariadna Itzel Zarate Santiago</p>
     </div>
   </footer>
+<!-- DIAPOSITIVA 6: MINIJUEGO INTERACTIVO DE CUIDADO CANINO -->
+    <section id="jueguito" class="slide slide-juego">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">APRENDE JUGANDO</span>
+          <h2>Cuida a tu perrito</h2>
+          <p>
+            Elige un collar, dale comida o agua fresca y vístelo para ver cómo responde.
+            Cuidar bien también es cuestión de atención diaria.
+          </p>
+        </div>
+
+        <div class="pet-game-board">
+          <!-- Escenario izquierdo con el perrito -->
+          <div class="pet-stage" aria-live="polite">
+            <div class="pet-status-bar">
+              <div class="stat-pill">
+                <span>Felicidad</span>
+                <strong id="petHappiness">60%</strong>
+              </div>
+              <div class="stat-pill">
+                <span>Pancita</span>
+                <strong id="petFullness">50%</strong>
+              </div>
+              <button type="button" class="btn-reset-pet" id="resetPetBtn">
+                Reiniciar
+              </button>
+            </div>
+
+            <div class="pet-bubble" id="petBubble">
+              ¡Hola! Pruébame un collar, dame comida o agua fresca, o ponme un suéter.
+            </div>
+
+            <!-- Escenario visual con la foto del perrito + collar y comida/agua -->
+            <div class="pet-canvas-wrap">
+              <div class="pet-photo-scene">
+                <img
+                  id="petMainPhoto"
+                  src="https://i.pinimg.com/1200x/f9/4d/45/f94d45b12475a903bfa3b95ca66c53a2.jpg"
+                  alt="Perrito para cuidar en el minijuego"
+                  class="pet-main-img"
+                  onerror="this.src='https://i.pinimg.com/736x/68/79/54/68795444d95fabf5e3a5115393badace.jpg';"
+                />
+
+                <!-- Tarjeta visual del collar seleccionado -->
+                <div id="petCollarCard" class="pet-collar-card" style="display: none;">
+                  <img
+                    id="petCollarImg"
+                    src=""
+                    alt="Collar seleccionado para el perrito"
+                    onerror="this.style.display='none';"
+                  />
+                  <span id="petCollarText">Collar</span>
+                </div>
+
+                <!-- Tarjeta visual de comida / agua fresca -->
+                <div id="petFoodCard" class="pet-food-card" style="display: none;">
+                  <img
+                    id="petFoodImg"
+                    src=""
+                    alt="Comida o agua para el perrito"
+                    onerror="this.style.display='none';"
+                  />
+                  <span id="petFoodText">Comida</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel lateral de opciones -->
+          <aside class="pet-controls" aria-label="Opciones para cuidar a tu perrito">
+            <!-- Categoría 1: Collars -->
+            <div class="control-group">
+              <h3 class="control-title">Collars</h3>
+              <div class="option-row">
+                <button type="button" class="pet-option-btn" data-category="collar" data-value="none">Sin collar</button>
+                <button type="button" class="pet-option-btn" data-category="collar" data-value="olive">Verde oliva</button>
+                <button type="button" class="pet-option-btn" data-category="collar" data-value="pink">Rosita</button>
+                <button type="button" class="pet-option-btn" data-category="collar" data-value="gold">Dorado</button>
+              </div>
+            </div>
+
+            <!-- Categoría 2: Dar de comer -->
+            <div class="control-group">
+              <h3 class="control-title">Dar de comer</h3>
+              <div class="option-row">
+                <button type="button" class="pet-option-btn" data-category="food" data-value="croquetas">Croquetas</button>
+                <button type="button" class="pet-option-btn" data-category="food" data-value="agua">Agua fresca</button>
+                <button type="button" class="pet-option-btn" data-category="food" data-value="premio">Premio sano</button>
+              </div>
+            </div>
+
+            <!-- Categoría 3: Vestirlo -->
+            <div class="control-group">
+              <h3 class="control-title">Vestirlo</h3>
+              <div class="option-row">
+                <button type="button" class="pet-option-btn" data-category="outfit" data-value="none">Sin ropa</button>
+                <button type="button" class="pet-option-btn" data-category="outfit" data-value="blush">Suéter rosa</button>
+                <button type="button" class="pet-option-btn" data-category="outfit" data-value="sage">Suéter verde</button>
+                <button type="button" class="pet-option-btn" data-category="outfit" data-value="cream">Suéter beige</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+      </div>
+    </section>
 
   <script src="scriptperritos.js"></script>
 </body>
