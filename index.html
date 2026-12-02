@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huellas Conscientes | Información y Prevención del Maltrato Canino</title>
+  <!-- Tipografías estilo editorial (serif para títulos + sans limpia para lectura) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styleperritos.css" />
+</head>
+<body>
+  <!-- Barra superior centrada estilo editorial -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <nav class="nav-group nav-left">
+        <a href="#que-es">¿Qué es?</a>
+        <a href="#mitos">Mitos y Realidades</a>
+      </nav>
+
+      <a href="#inicio" class="brand">
+        
+        <span>HUELLAS CONSCIENTES</span>
+      </a>
+
+      <nav class="nav-group nav-right">
+        <a href="#tenencia">Tenencia Responsable</a>
+        <a href="#como-actuar">¿Cómo actuar?</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+
+    <!-- Menú desplegable en celular -->
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="#que-es">¿Qué es?</a>
+      <a href="#mitos">Mitos y Realidades</a>
+      <a href="#tenencia">Tenencia Responsable</a>
+      <a href="#como-actuar">¿Cómo actuar?</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- DIAPOSITIVA 1: HERO CON CUADRITOS + PERRITO -->
+    <section class="slide slide-hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Educación y bienestar animal</span>
+          <h1>Informar es el primer paso para protegerlos.</h1>
+          <p>
+            El maltrato canino no siempre se ve a simple vista: también incluye el abandono,
+            el encierro prolongado, la falta de agua o alimento y la omisión de atención veterinaria.
+          </p>
+          <div class="hero-actions">
+            <a href="#que-es" class="btn btn-olive">Conocer señales de alerta</a>
+            <a href="#como-actuar" class="btn btn-cream">¿Qué hacer ante un caso?</a>
+          </div>
+        </div>
+
+        <!-- Espacio listo para tu imagen de perrito (ideal en PNG sin fondo o foto cuadrada) -->
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <!-- Reemplaza el src por tu imagen, por ejemplo: src="img/perrito-hero.png" -->
+            <img
+              src="https://i.pinimg.com/736x/68/79/54/68795444d95fabf5e3a5115393badace.jpg"
+              alt="Perrito feliz y bien cuidado"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIAPOSITIVA 2: FONDO AMARILLITO CREMA (TARJETAS TIPO POLAROID) -->
+    <section id="que-es" class="slide slide-que-es">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">IDENTIFICA LAS SEÑALES</span>
+          <h2>Formas comunes de maltrato y negligencia</h2>
+          <p>Reconocer estas situaciones a tiempo ayuda a prevenir daños graves y fomentar el respeto.</p>
+        </div>
+
+        <div class="grid-cards">
+          <article class="polaroid-card tilt-left">
+            <div class="card-tag">01. Negligencia básica</div>
+            <h3>Falta de agua, comida o refugio</h3>
+            <p>
+              Dejar a un perro sin agua limpia, alimento adecuado o resguardo frente al sol extremo,
+              la lluvia o el frío afecta directamente su salud.
+            </p>
+          </article>
+
+          <article class="polaroid-card">
+            <div class="card-tag">02. Confinamiento</div>
+            <h3>Encierro o amarre prolongado</h3>
+            <p>
+              Mantenerlos atados con cadenas cortas o encerrados en azoteas sin sombra ni interacción
+              genera estrés crónico y problemas físicos.
+            </p>
+          </article>
+
+          <article class="polaroid-card tilt-right">
+            <div class="card-tag">03. Salud</div>
+            <h3>Omisión de atención médica</h3>
+            <p>
+              Ignorar heridas, infecciones, parásitos graves o enfermedades sin buscar atención
+              veterinaria prolonga el sufrimiento del animal.
+            </p>
+          </article>
+
+          <article class="polaroid-card">
+            <div class="card-tag">04. Violencia</div>
+            <h3>Agresión física o abandono</h3>
+            <p>
+              Golpes, maltrato psicológico o abandonar a un perro en la calle lo expone a atropellos,
+              hambre y enfermedades.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIAPOSITIVA 3: FONDO VERDE OLIVA INTENSO (ESTILO SELLO / FILOSOFÍA) -->
+    <section id="mitos" class="slide slide-mitos">
+      <div class="container">
+        <div class="section-header centered light-text">
+          <span class="eyebrow">DESMINTIENDO CREENCIAS</span>
+          <h2>Mitos y realidades</h2>
+          <p>Filtra las ideas más comunes para aclarar conceptos clave sobre el cuidado canino.</p>
+        </div>
+
+        <div class="filter-buttons" role="tablist" aria-label="Filtrar tarjetas">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="mito">Mitos</button>
+          <button class="filter-btn" data-filter="realidad">Realidades</button>
+        </div>
+
+        <div class="grid-2" id="mythsGrid">
+          <article class="stamp-box" data-type="mito">
+            <span class="pill pill-mito">Mito</span>
+            <h3>"Si está en la azotea o patio, no le pasa nada"</h3>
+            <p>
+              La exposición directa al sol, lluvias, cambios bruscos de temperatura y el aislamiento
+              provocan golpes de calor, deshidratación y ansiedad.
+            </p>
+          </article>
+
+          <article class="stamp-box" data-type="realidad">
+            <span class="pill pill-realidad">Realidad</span>
+            <h3>La esterilización ayuda a prevenir el abandono</h3>
+            <p>
+              Esterilizar de forma responsable reduce la sobrepoblación callejera y disminuye riesgos
+              de diversas enfermedades.
+            </p>
+          </article>
+
+          <article class="stamp-box" data-type="mito">
+            <span class="pill pill-mito">Mito</span>
+            <h3>"Los perros callejeros ya están acostumbrados"</h3>
+            <p>
+              Ningún perro está hecho para vivir sin agua segura, alimento o atención médica; la
+              calle implica riesgos constantes.
+            </p>
+          </article>
+
+          <article class="stamp-box" data-type="realidad">
+            <span class="pill pill-realidad">Realidad</span>
+            <h3>El cuidado diario requiere tiempo y presupuesto</h3>
+            <p>
+              Tener un perro implica un compromiso de 10 a 15+ años con vacunas, desparasitación,
+              alimentación adecuada, paseo y compañía.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIAPOSITIVA 4: FONDO AMARILLITO SUAVE (TENENCIA RESPONSABLE) -->
+    <section id="tenencia" class="slide slide-tenencia">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">líneas de ayuda y acopio</span>
+          <h2>Red de apoyo y recaudación</h2>
+          <p>No necesitas adoptar para marcar la diferencia: también puedes sumar con información, insumos, difusión o apoyo a quienes rescatan y atienden perritos.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Líneas y procuradurías de referencia</h3>
+            <p>
+             Consejo Ciudadano (Línea vs. el Maltrato Animal): 55 5533 5533 y denuncia.animal@consejociudadanomx.org.mx. PROFEPA (fauna silvestre): 800 776 3372 y denuncias@profepa.gob.mx.
+              Revisa también las instancias locales de tu estado o municipio.
+            </p>
+          </div>
+           <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Colecta de alimento e insumos</h3>
+            <p>
+              Apoya a refugios o rescatistas verificados con croquetas en bolsa cerrada, desparasitantes, gasas, cobijas limpias o apoyo para consultas y esterilizaciones,
+               coordinando antes qué necesitan más.
+            </p>
+          </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Ayuda sin adoptar y difusión responsable</h3>
+            <p>
+              Comparte casos reales con datos claros, apoya colectas o campañas de
+               esterilización y verifica siempre el contacto y la transparencia de los grupos o autoridades de tu localidad antes de publicar o donar.
+            </p>
+          </div>
+      </div>
+    </section>
+
+    <!-- DIAPOSITIVA 5: FONDO ROSITA EMPOLVADO (CÓMO ACTUAR) -->
+    <section id="como-actuar" class="slide slide-actuar">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">GUÍA PRÁCTICA PARA CASOS EN VIVIENDA</span>
+          <h2>¿Qué hacer ante un posible caso de maltrato?</h2>
+          <p>Actuar con precaución y orden nos ayuda canalizar mejor la situación, ya que a menudo ignoramos estas problemáticas no por falta de interés, 
+            sino porque desconocemos cómo brindar ayuda, y el estar informados es el primer paso para dejar de ser espectadores y actuar de forma responsable</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-number">1</span>
+            <h3>Prioriza tu seguridad</h3>
+            <p>
+              No te pongas en riesgo ni confrontes de forma agresiva a personas que puedan reaccionar
+              violentamente.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h3>Reúne datos objetivos</h3>
+            <p>
+              Anota fecha, hora, ubicación exacta, descripción de lo observado y, si es seguro hacerlo
+              sin exponerte, fotos o videos.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-number">2</span>
+            <h3>Ofrece apoyo básico si es seguro</h3>
+            <p>
+            Si está deshidratado o en la calle y es viable hacerlo sin riesgo, acércale agua limpia o comida 
+            con calma, evitando forzarlo a comer o tocar heridas sin precaución.
+            </p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-number">3</span>
+            <h3>Acude a instancias correspondientes</h3>
+            <p>
+              Infórmate sobre los canales oficiales de protección animal, autoridades locales o
+              colectivos de rescate de tu comunidad.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p><strong>HUELLAS CONSCIENTES</strong> Proyecto web informativo sobre prevención del maltrato canino</p>
+      <p class="footer-note">Realizado por Ariadna Itzel Zarate Santiago</p>
+    </div>
+  </footer>
+
+  <script src="scriptperritos.js"></script>
+</body>
+</html>
