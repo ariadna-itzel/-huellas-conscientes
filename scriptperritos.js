@@ -1,4 +1,4 @@
-// Menú móvil
+
 const menuToggle = document.getElementById("menuToggle");
 const mobileMenu = document.getElementById("mobileMenu");
 
@@ -16,7 +16,7 @@ if (menuToggle && mobileMenu) {
   });
 }
 
-// Filtro de Mitos y Realidades
+
 const filterButtons = document.querySelectorAll(".filter-btn");
 const infoBoxes = document.querySelectorAll("#mythsGrid .stamp-box");
 
@@ -35,7 +35,7 @@ filterButtons.forEach((button) => {
   });
 });
 
-// Barra de progreso del checklist de tenencia responsable
+
 const careItems = document.querySelectorAll(".care-item");
 const progressLabel = document.getElementById("progressLabel");
 const progressFill = document.getElementById("progressFill");
@@ -59,9 +59,7 @@ careItems.forEach((item) => {
 
 updateChecklistProgress();
 
-// =========================================================
-// MINIJUEGO INTERACTIVO DE CUIDADO CANINO
-// =========================================================
+
 const petHappinessEl = document.getElementById("petHappiness");
 const petFullnessEl = document.getElementById("petFullness");
 const petBubbleEl = document.getElementById("petBubble");
